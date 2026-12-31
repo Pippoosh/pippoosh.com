@@ -52,6 +52,10 @@ a:hover {
   color: #c6fdfc;
 }
 
+.title-burning {
+  color: #c084fc;
+}
+
 ::selection {
   background: #3a322a;
   color: var(--fg);
