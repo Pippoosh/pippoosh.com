@@ -170,6 +170,31 @@ nav a {
   color: var(--fg);
 }
 
+.upcoming-cover {
+  display: grid;
+  gap: 0.65rem;
+  align-content: start;
+  width: min(100%, calc(100dvh - 12rem));
+}
+
+.upcoming-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  background: #000;
+}
+
+.upcoming-cover span {
+  font-weight: 700;
+}
+
+.upcoming-cover time {
+  color: var(--muted);
+}
+
 .discography {
   max-width: 44rem;
   margin: 0 auto;
